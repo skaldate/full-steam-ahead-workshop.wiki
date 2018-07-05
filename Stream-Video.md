@@ -32,6 +32,13 @@ _File: /scripts/video.html_
   ```
 
 ### Play/Stop Video
+* Remove autoplay attribute of video element
+_File: index.html_
+
+```html
+<video id="video"></video>
+```
+
 * Play button is already added to index.html file with id "play"
 * Access the play button and create a function that will run when the button is clicked
 * Replace code in video.js -step 2 with following code to start video when play button is clicked
