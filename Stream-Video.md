@@ -4,7 +4,7 @@
 _File: index.html_
 
 ```html
-<video id="video"></video>
+<video id="video" autoplay></video>
 ```
 
 ### Stream video from device camera to video element
