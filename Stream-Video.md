@@ -4,7 +4,7 @@
 _File: index.html_
 
 ```html
-<video id="video" autoplay></video>
+<video id="video"></video>
 ```
 
 ### Stream video from device camera to video element
@@ -28,11 +28,12 @@ _File: /scripts/video.html_
       .then(stream => { //then get the stream of the video
         videoStream = stream; //store the stream in videostream 
         videoElement.srcObject = videoStream; //assign the stream to video element's src object.
+        videoElement.play();
      })
   ```
 
 ### Play/Stop Video
-* Remove autoplay attribute of video element
+
 _File: index.html_
 
 ```html
@@ -53,6 +54,8 @@ _File: index.html_
       .then(stream => { //then get the stream of the video
         videoStream = stream; //store the stream in videostream 
         videoElement.srcObject = videoStream; //assign the stream to video element's src object.
+        videoElement.play();
+
      })      
   })
 ```
